@@ -13,9 +13,12 @@ stays shipped and C1 is published beside it, labelled. The write-ups give every 
 The write-up is [`docs/ARTICLE.md`](docs/ARTICLE.md); a short version is
 [on Hugging Face](https://huggingface.co/KevinVaillancourt/aya-retrieval-6.37/blob/main/ARTICLE.md) (`docs/submission/HF_ARTICLE.md`).
 
-Built for the [Lexsi AI Safety and Alignment Hackathon](https://hackathon.lexsi.ai) (1 to 15 November
-2026), Track 3, Agentic Fine-tuning. Author: Kevin Vaillancourt, working with an AI assistant
-(Claude) as an executive-function accommodation.
+- **Built for:** the [Lexsi AI Safety and Alignment Hackathon](https://hackathon.lexsi.ai), 1 to 15 November 2026,
+  Track 3, Agentic Fine-tuning
+- **Status:** complete; 6.37 shipped, C1 published beside it, labelled (R-296)
+- **Author:** Kevin Vaillancourt, working with an AI assistant (Claude) as an executive-function accommodation; see
+  [AI use](#ai-use)
+- **Licence:** Apache-2.0 for the code; Tiny Aya, and anything trained from it, CC-BY-NC-4.0
 
 Published on Hugging Face: the adapter
 ([aya-retrieval-6.37](https://huggingface.co/KevinVaillancourt/aya-retrieval-6.37)), the training and outside-writer
@@ -96,7 +99,7 @@ answer, or decline when the chat never held the fact.
 - Where to look: `RECORDS.md` (every decision and number), the README (reproduction), and the two Hugging Face
   collections.
 
-## Results at a glance
+## Results
 
 Base is the untrained Tiny Aya Global. The tool is the full-text search over messages older than the last three
 exchanges. Code is code that searches on every turn with the newest message as the query, then hands base the
@@ -155,7 +158,7 @@ by `scripts/make_article.py`. [`RECORDS.md`](RECORDS.md) is the dated log of eve
 marked PRE-SPRINT, SPRINT or REOPENED. [`STANDARD.md`](STANDARD.md) is an earlier version of the author's research
 standard (rules 1 to 12); the rule numbers above 12 in the papers refer to version 3, which is not in this repository.
 
-## Setup
+## Run it
 
 Needs Python 3.12 and one 10 GB GPU. Training the shipped seed peaked at 7.83 GiB of card memory and took 34 minutes; the sealed run's inference peak was 7.02 GiB. On Windows, match the PyTorch build to your driver.
 
@@ -410,7 +413,7 @@ writing from one brief (in the set's folder), frozen by SHA-256 before anyone re
 | `data/blind_dev/` | R-142, R-143, R-146 | a development set since R-151, when candidate 7 was designed from 6.37's failures on it |
 | `data/blind_dev2/` | R-152, R-157 | the test set for the 7.x candidates (R-151, R-156); no 7.x candidate passed, so its 6.37 run became a report on the shipped adapter, read by no decision that changed 6.37 (R-157) |
 
-## Known limits
+## Limits
 
 - On S3, written by outside writers, 6.37 names its own in-view wrong value on 21.8% of wrong-view questions (base 3.7%) and a
   listed value on 40.4% of never-told questions whose search returned text (base 5.9%); code that searches every turn recalls more than it. S3's
@@ -464,7 +467,7 @@ The behaviours come from Latent Lab Explorer, the author's local chat engine, wh
 with code around a Llama model. This project asks whether they can be trained into the model's
 weights instead. Nothing from that project's code or test sets is used here.
 
-## Layout
+## Repository layout
 
 | Path | What it holds |
 |---|---|
@@ -547,7 +550,7 @@ the commits every result was made with and no model weights. `tests/test_inferen
 tokenizer, so CI runs it only when the repository has an `HF_TOKEN` secret; without one, CI says so and runs the
 other test files.
 
-## Declaration, AI use and team
+## AI use
 
 - Outside the hackathon: only the plan of 20 October (R-001) and Latent Lab Explorer, the author's local chat engine,
   none of whose code, test sets or private chats is in this repository. Everything else was made from 1 November 2026
@@ -594,7 +597,7 @@ other test files.
   R-310 to R-314 published (R-315); a list of search words removed from the public history (R-316 to R-318);
   wording and stale-line fixes after a read of the public repos (R-319, R-320).
 
-## Licences
+## Licence
 
 The code here is Apache-2.0. Tiny Aya is CC-BY-NC-4.0, and anything trained from it carries that
 licence. See [`NOTICE`](NOTICE).

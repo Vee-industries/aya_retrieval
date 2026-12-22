@@ -11107,3 +11107,11 @@ consistent and representing myself well". Changed:
    "Saturday 19:00" to 23:00, as R-243 moved it.
 Left as they are: HANDOFF.md's bullets under "the state before publication, kept for the history", which that line
 labels as past; ARTICLE.md's changelog, which logs that file's own versions. No number, result or past entry changed.
+
+## R-321 · 2026-12-22 09:57 EST · AFTER PUBLICATION · README given the layout shared by the author's public repos
+
+Kevin, in chat, to "Give all five READMEs the same layout and voice?": "Yes, match them". README.md's "Built for ...
+Author" paragraph is now a four-line block (Built for, Status, Author, Licence), and six headings are renamed to the
+names every one of his public repos now uses: Results at a glance to Results, Setup to Run it, Known limits to Limits,
+Layout to Repository layout, "Declaration, AI use and team" to AI use, Licences to Licence. No section's text, number
+or order changed; no past entry changed.
