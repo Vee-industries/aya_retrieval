@@ -217,7 +217,7 @@ its weights' SHA-256 matches the sealed manifest (`results/freeze/sealed_manifes
 ```
 
 To train the shipped one from
-scratch (about 35 minutes on an RTX 3080), into a folder apart from the downloaded weights and under a report name
+scratch (about 34 minutes on an RTX 3080), into a folder apart from the downloaded weights and under a report name
 apart from the committed reports (without `--report-name` the run writes over `results/recall_train/seed_82.json`):
 
 ```bash
@@ -478,7 +478,7 @@ weights instead. Nothing from that project's code or test sets is used here.
 | `results/freeze/` | The freeze (R-154): the judge's brief, the judges' measured spread, a trial manifest, and the sealed manifest (`sealed_manifest.json`, R-160): SHA-256 hashes of the scorer, sealed pools, judge brief, human check and adapter |
 | `results/analysis/R-162/` | The sealed final run scored against the registered rules, one file per condition (`scripts/records/score_r162.py`; the runs themselves are `results/recall_eval/final_*`) |
 | `results/coherence/R-162/` | The sealed run's blind coherence sheets with their keys, each judge's brief, agent id, marks and wall time |
-| `results/panels/` | Each panel's brief and round messages, by record; R-134's with every expert's answer |
+| `results/panels/` | Each panel's brief, round messages and output, and each count's output, by record; R-134's with every expert's answer |
 | `results/human_check/` | The blind check of the scorer by me (the author) and a second, independent marker (R-139, R-144, R-145) |
 | `tests/` | The test suite |
 | `demo/` | The scripted demo conversation; its transcripts are in `results/demo/`, every turn in `docs/demo.md` (`scripts/make_demo_table.py`, R-175) |
@@ -487,7 +487,7 @@ weights instead. Nothing from that project's code or test sets is used here.
 | `figures/` | The write-up's figures, drawn from `results/` by `scripts/make_figures.py` |
 | `RECORDS.md`, `HANDOFF.md`, `docs/PROJECT_MAP.md` | The dated log of every decision and result; where the project stands; what each part does and how the parts connect (R-216) |
 | `data/screens/` | Every candidate's training set and writer files, each with its provenance file; `data/heldout3/` holds S3, sealed and hashed (R-179) and opened once for its run on 14 November (R-280) |
-| `results/demo2/`, `results/panels/` | Demo2 runs and judge folders; each panel's and count's output, by record |
+| `results/demo2/` | Demo2 runs and judge folders |
 | `results/s3/` | S3, the second sealed test: one run file an arm and seed, the ship rule's result (`ship_rule.json`, R-287) and the coherence sheet, key and judges' marks (`coherence/`, R-284 to R-286) |
 | `scripts/run_s3_eval.py`, `scripts/records/score_s3.py` | S3's runner (`--final` checks the seal manifest before loading the model) and its scorer (`sheet`, `tally`, `rule`; registered R-281, shown failing planted results first, R-282) |
 | `docs/` | The long write-up (`ARTICLE.md`), 6.37's and C1's model cards (`MODEL_CARD.md`, `MODEL_CARD_C1.md`), and in `docs/submission/` the short paper (`HF_ARTICLE.md`), the form abstract (`ABSTRACT.md`) and the publishing plan (`PUBLISH.md`); every built file made from `results/` by `scripts/make_article.py` from its template; sample rows in `docs/samples/` |
@@ -584,12 +584,15 @@ other test files.
   fixes (R-302). R-304: two private names that a sweep record had named were removed from the whole history; every
   commit from 10 November on has a new id (map in `results/scrub/`). An audit of R-303's write-up and its fixes
   (R-305).
-- **15 November, after publication (R-307, R-309, R-311, R-313), this version.** A last audit's fixes (R-307); an
+- **15 November, after publication (R-307, R-309, R-311, R-313).** A last audit's fixes (R-307); an
   editorial review's fixes (R-309): 6.37 named as beating the whole chat only at 58 messages, the one size the whole chat ran at, the N-hit term names the asked
   category, statements no longer counted as a gain over code, the K1.3 demo-change sentence limited to what is
   shown, 6.37 and C1 read against the same S3 lines, and in the short paper the S3 faults in the claim, the
   LongMemEval-S split, `older` alone, the wider N-hit count and why C1 failed (c); an audit of R-309 and a final
   editorial check, and their fixes (R-311, R-313).
+- **15 November to 22 December (R-314 to R-320), this version.** The audit of R-311 and R-313 and its fixes (R-314);
+  R-310 to R-314 published (R-315); a list of search words removed from the public history (R-316 to R-318);
+  wording and stale-line fixes after a read of the public repos (R-319, R-320).
 
 ## Licences
 

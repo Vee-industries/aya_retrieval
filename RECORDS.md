@@ -11094,3 +11094,16 @@ lines left as they are.
 2. HANDOFF.md, R-306's bullet: "(1) filing the form by 06:59 Eastern on 16 November" now says "done, R-317", as
    HANDOFF.md's R-318 state line says.
 No number, result or past entry changed.
+
+## R-320 · 2026-12-22 09:53 EST · AFTER PUBLICATION · Stale lines fixed across README.md, HANDOFF.md and PROJECT_MAP.md
+
+Kevin, in chat, of the minor items R-319's read left: "if you can fix them just fix them ... i just want to [be]
+consistent and representing myself well". Changed:
+1. README.md: "about 35 minutes" to "about 34" (train_seconds 2054, as README's other two lines say); the two Layout
+   rows for `results/panels/` merged into one; the changelog's "this version" moved to a new last line covering R-314
+   to R-320.
+2. HANDOFF.md: the header's "updated 2026-11-15 (R-306, session 3fe62a52)" now names R-318, R-319 and R-320.
+3. docs/PROJECT_MAP.md: "Reopened from R-179" to R-177 (R-177 reopened the project; R-179 sealed S3); S3's deadline
+   "Saturday 19:00" to 23:00, as R-243 moved it.
+Left as they are: HANDOFF.md's bullets under "the state before publication, kept for the history", which that line
+labels as past; ARTICLE.md's changelog, which logs that file's own versions. No number, result or past entry changed.

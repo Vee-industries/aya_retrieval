@@ -8,7 +8,7 @@ are.
 
 A LoRA adapter on Tiny Aya Global that searches its own chat history with a keyword tool (AgentTune's
 `search_corpus`, SQLite FTS, OR search, top 5) and answers with the stored fact, or says it was not told. Lexsi
-hackathon, Track 3. Submitted as 6.37 (R-172). Reopened from R-179 to fix the demo weakness (answering never-told
+hackathon, Track 3. Submitted as 6.37 (R-172). Reopened from R-177 to fix the demo weakness (answering never-told
 questions from unrelated passages, copying wrong answers).
 
 ## Parts
@@ -42,7 +42,7 @@ questions from unrelated passages, copying wrong answers).
    stopped if Demo2 bombs (fewer than 3 of 6 older or 3 of 4 never-told by the two-judge rule; Kevin keeps this gate).
 3. Otherwise it scores seed 82 (screen, hard_dev, probe, stresses, outside-writer sets), trains and scores 83, then 94.
 4. `decide_r191.py` gives each candidate's lines and the shippable pick.
-5. The pick runs the sealed S3 once (`qs3.sh PICK`), Saturday 19:00 at the latest (R-194, R-202).
+5. The pick runs the sealed S3 once (`qs3.sh PICK`), Saturday 23:00 at the latest (R-194, R-202; moved 4 hours by R-243).
 
 ## Candidate chain (K4.x)
 

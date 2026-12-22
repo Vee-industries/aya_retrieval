@@ -1,6 +1,6 @@
 # Handoff
 
-Created 2026-11-13 12:46 ET (R-216); updated 2026-11-15 (R-306, session 3fe62a52). Read this, then
+Created 2026-11-13 12:46 ET (R-216); updated 2026-11-15 (R-318) and 2026-12-22 (R-319, R-320). Read this, then
 `docs/PROJECT_MAP.md`, then `RECORDS.md` from R-227 (the stage tries) and closely R-273 to R-306, and `results/panels/R-294/` to `R-305/`.
 
 ## State
