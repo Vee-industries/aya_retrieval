@@ -11081,3 +11081,16 @@ Kevin, in chat, to "Force-push the reworded history to GitHub?" (after asking wh
    one word it found, in a fictional outside-writer chat; left, as R-316's scope says. 37 links in the seven public
    documents, each 200 logged out. The desktop copy renamed `Lexsi write-up 2026-11-15 (b7570b8)`; its 30 files are
    the same at b7570b8 as at 15d3604. Hugging Face holds no RECORDS.md and did not change.
+
+
+## R-319 · 2026-12-22 09:36 EST · AFTER PUBLICATION · Two wording errors fixed in README.md and HANDOFF.md
+
+Kevin, in chat, to a read of his public repos for errors: "Fix the 10" (ten errors, two of them here). A read-only
+proofread of README.md, docs/ARTICLE.md, both model cards, docs/submission/HF_ARTICLE.md, docs/demo.md,
+docs/PROJECT_MAP.md and HANDOFF.md found no wrong number, broken command or typo; it found these two, and minor stale
+lines left as they are.
+1. README.md, the reopened section: "two of ten reviewers (R-295, R-298) and two of thirteen (R-301, R-303)" now reads
+   "two rounds of ten reviewers (R-295, R-298) and two of thirteen", as README's changelog and ARTICLE.md say.
+2. HANDOFF.md, R-306's bullet: "(1) filing the form by 06:59 Eastern on 16 November" now says "done, R-317", as
+   HANDOFF.md's R-318 state line says.
+No number, result or past entry changed.

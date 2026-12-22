@@ -47,7 +47,7 @@ rate, 51 of 708 (7.2%), had to be no higher than the untrained model's 14 of 236
 S3, 6.37 itself does worse than the untrained model on both faults, and code that searches every turn (161 of 414)
 and the whole chat (274 of 414) recall more than either trained model. C1 seed 82 is published beside 6.37, labelled
 as failing one clause: [aya-retrieval-c1](https://huggingface.co/KevinVaillancourt/aya-retrieval-c1) (R-296). Four
-review rounds checked the write-ups: two of ten reviewers (R-295, R-298) and two of thirteen (R-301, R-303). The long write-up, sections 7 to 9, gives every
+review rounds checked the write-ups: two rounds of ten reviewers (R-295, R-298) and two of thirteen (R-301, R-303). The long write-up, sections 7 to 9, gives every
 candidate, ruling and number.
 
 ## Submission summary

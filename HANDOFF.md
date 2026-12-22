@@ -29,7 +29,7 @@ Created 2026-11-13 12:46 ET (R-216); updated 2026-11-15 (R-306, session 3fe62a52
   in the seven public documents opened logged out (R-306). Before it: two thirteen-lane review rounds (R-301, R-303),
   audits (R-299, R-302, R-305), and R-304, which removed two private names from the whole git history (every commit
   from 10 November on has a new id; map in `results/scrub/`). **Waiting on Kevin:** (1) filing the form by 06:59
-  Eastern on 16 November (`docs/submission/ABSTRACT.md`, the links in `docs/submission/PUBLISH.md`); (2) asking GitHub
+  Eastern on 16 November (done, R-317; `docs/submission/ABSTRACT.md`, the links in `docs/submission/PUBLISH.md`); (2) asking GitHub
   Support to purge the old commits, which still open by id; (3) his calls on the two papers' lengths. The clash between
   STANDARD rule 36 and the privacy rule waits for the Model standards session (note in the session notes folder).
 - The bullets below are the state before publication, kept for the history.
